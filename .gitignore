@@ -1,0 +1,15 @@
+# Obsidian - per-machine state (do not sync via git)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# OneDrive / Windows noise
+desktop.ini
+Thumbs.db
+~$*
+*.tmp
+*.laccdb
+
+# OS
+.DS_Store
